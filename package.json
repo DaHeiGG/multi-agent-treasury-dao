@@ -1,0 +1,23 @@
+{
+  "name": "multi-agent-treasury",
+  "version": "1.0.0",
+  "description": "Multi-Agent Treasury DAO for Synthesis Hackathon 2026",
+  "main": "agent.js",
+  "scripts": {
+    "deploy": "node deploy.js",
+    "start": "node agent.js",
+    "demo": "node demo.js"
+  },
+  "keywords": [
+    "ai-agent",
+    "ethereum",
+    "dao",
+    "synthesis",
+    "hackathon"
+  ],
+  "author": "RSH_Agent",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.16.0"
+  }
+}
